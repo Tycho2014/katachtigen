@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Katachtigen</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <div class="title">
+        <h1>Katachtigen</h1>
+        
+      </div>
+      <br>
+      <div class="under_Title">
+        <p>Welkom op deze webpagina, hier vind je van alles over katachtigen! 
+      
+        </p>
+      </div>
+      <br>
+      <br>
+      <button type="button" class="collapsible">De leeuw:</button>
+        <div class="content">
+         <h2> De leeuw:</h2>
+         <h5>(Bijnaam: koning van de dieren)</h4>
+         <p>De leeuw is een roofdier, die één van de grootste katachtigen is ter wereld. 
+         Daarom wordt hij ook de koning van de dieren (of jungle genoemd).
+         Leeuwen komen voor in delen van Afrika en India (Dus niet in de jungle).
+         Een leeuw jaagt alleen, in paartjes of in grotere groepen. 
+         Hoe groter de jachtgroep, hoe groter het gevangen dier. 
+         Een groep leeuwen jaagt voornamelijk op antilopen, zebra's, kafferbuffels, herten (in India) en andere grote herbivoren.
+         
+      
+         
+         </p>
+         
+         <img class="photo"src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/African_Lion_Panthera_leo_Male_Pittsburgh_2800px.jpg/330px-African_Lion_Panthera_leo_Male_Pittsburgh_2800px.jpg" />
+         <h6>Bron: Wikipedia</h6>
+         <br>
+         <h5 class="iusn_K">IUCN-status: Kwetsbaar</h5>
+        </div>
+        <br>
+        <br>
+        
+        <button type="button" class="collapsible">Het luipaard:</button>
+          <div class="content">
+          <p>Het luipaard, ook wel panter genoemd is een roofdier dat leeft in Afrika en Azië.
+            De kleur van het luipaard kan variëren, van bijna wit tot geheel zwart bij de zwarte panters.
+            De luipaard is 's nachts of tijdens zonsondergang actief. Hij jaagt meestal 's avonds of 's nachts. 
+            Hij jaagt bijna nooit overdag, omdat hij dan te veel opvalt voor andere dieren.
+          </p>
+          <img class="photo"src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/African_leopard%2C_Panthera_pardus_pardus%2C_near_Lake_Panic%2C_Kruger_National_Park%2C_South_Africa_%2819448654130%29.jpg/330px-African_leopard%2C_Panthera_pardus_pardus%2C_near_Lake_Panic%2C_Kruger_National_Park%2C_South_Africa_%2819448654130%29.jpg" />
+         <h6>Bron: Wikipedia</h6>
+         <br>
+         <h5 class="iusn_K">IUCN-status: Kwetsbaar</h5>
+        </div>
+        <br>
+        <br>
+         <button type="button" class="collapsible">De huiskat:</button>
+        <div class="content">
+         <h2>De huiskat:</h2>
+         
+         <p>
+           De huiskat is het oudste huisdier van de mens, want ook 9000 jaar geleden hadden mensen al huiskatten.
+           De kat is een goede klimmer en kan snel rennen.
+           Katten houden meestal niet van water, maar kunnen wel goed zwemmen.
+           
+           
+         </p>
+         
+         <img class="photo"src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Cat_poster_2.jpg/330px-Cat_poster_2.jpg" />
+         <h6>Bron: Wikipedia</h6>
+         <br>
+         <h5 class="iusn_G">IUCN-status: Niet bedreigd</h5>
+        </div>
+        <br>
+        <br>
+         <button type="button" class="collapsible">De wilde kat:</button>
+        <div class="content">
+         <h2>De wilde kat:</h2>
+         
+         <p>
+           De wilde kat is een roofdier dat leeft in heel veel landen waaronder Nederland, er zijn in totaal vijf katten gezien.
+           Hij of zij jaagt s'nachts op knaagdieren haasachtigen en vogels.
+           De kat heeft een lichtgele tot donkergrijze vacht met een licht zichtbaar strepenpatroon en een geringde staart.
+           
+         </p>
+         
+         <img class="photo"src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/European_Wildcat_Nationalpark_Bayerischer_Wald_02.jpg/330px-European_Wildcat_Nationalpark_Bayerischer_Wald_02.jpg" />
+         <h6>Bron: Wikipedia</h6>
+         <br>
+         <h5 class="iusn_G">IUCN-status: Niet bedreigd</h5>
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <footer>
+          <small>
+           <h2>Bedankt voor het lezen!</h2>
+           <p>Gemaakt door Tycho</p>
+          </small>
+        </footer>
+      
+      
+      
+      
+      <script>
+        var coll = document.getElementsByClassName("collapsible");
+        var i;
+
+        for (i = 0; i < coll.length; i++) {
+        coll[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var content = this.nextElementSibling;
+        if (content.style.display === "block") {
+        content.style.display = "none";
+    } else {
+      content.style.display = "block";
+    }
+  });
+}
+        
+      </script>
+  </body>
+</html>
